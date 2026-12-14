@@ -1,0 +1,38 @@
+#
+# OrangeFox Recovery build variables for Samsung Galaxy A41 (a41 / SM-A415F)
+#
+
+export OF_MAINTAINER="0p4n1k"
+export FOX_BUILD_TYPE="Unofficial"
+export FOX_TARGET_DEVICES="a41,a41xx,a41eea,SM-A415F"
+
+export FOX_VANILLA_BUILD=1
+export FOX_SAMSUNG_DEVICE=1
+export FOX_DYNAMIC_SAMSUNG_FIX=1
+export FOX_DELETE_AROMAFM=1
+export FOX_DELETE_MAGISK_ADDON=1
+export FOX_REMOVE_ZIP_BINARY=1
+export FOX_ENABLE_APP_MANAGER=0
+
+export OF_TWRP_COMPATIBILITY_MODE=1
+export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
+export OF_NO_RELOAD_AFTER_DECRYPTION=1
+
+# Display & Notch (1080x2400 Infinity-U waterdrop notch)
+export OF_SCREEN_H=2400
+export OF_STATUS_H=84
+export OF_STATUS_INDENT_LEFT=48
+export OF_STATUS_INDENT_RIGHT=48
+export OF_CLOCK_POS=1
+export OF_HIDE_NOTCH=0
+export OF_ALLOW_DISABLE_NAVBAR=0
+
+# Hardware extras
+export OF_FLASHLIGHT_ENABLE=0
+export OF_USE_GREEN_LED=0
+
+export OF_QUICK_BACKUP_LIST="/boot;/data;/super;"
+export OF_DEFAULT_TIMEZONE="CET-1;CEST,M3.5.0,M10.5.0"
+
+export ALLOW_MISSING_DEPENDENCIES=true
+export LC_ALL="C"
